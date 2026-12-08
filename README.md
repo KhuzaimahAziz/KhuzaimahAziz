@@ -2,7 +2,7 @@
 
 **Spatial data scientist and product lead building geospatial AI for climate and infrastructure.**
 
-![Earth from space, using NASA Blue Marble satellite imagery](assets/earth-banner.jpg)
+<img src="assets/sundarbans-landsat.jpg" alt="Landsat 7 image of tidal channels and mangrove forests in the Sundarbans" width="720">
 
 [![Polisense AI](https://img.shields.io/badge/Polisense%20AI-0F766E?style=for-the-badge)](https://polisenseai.com/team)
 [![GeoGridLens](https://img.shields.io/badge/GeoGridLens-6D38BD?style=for-the-badge)](https://khuzaimahaziz.github.io/geogridlens/)
@@ -52,4 +52,4 @@ For my MSc thesis at Leipzig University, with supervision from GFZ, I compared g
 
 I studied Earth systems and remote sensing at Leipzig University and GIS and space science at the University of Karachi. Before Polisense, I worked on EV charger health at E.ON Group Innovations and on medical computer vision. I’m especially interested in how well models transfer to new regions and how to validate satellite-derived signals against local observations.
 
-<sub>Banner imagery from NASA’s [Blue Marble satellite composite](https://science.nasa.gov/photojournal/earth/).</sub>
+<sub>Landsat 7 imagery by Jesse Allen for NASA Earth Observatory. [Sundarbans, Bangladesh](https://science.nasa.gov/earth/earth-observatory/sundarbans-bangladesh-7028/)</sub>
